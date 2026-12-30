@@ -1,0 +1,6 @@
+{
+  "name": "Tech.Care",
+  "description": "Tech.Care clinical patient care dashboard for monitoring vital signs, blood pressure trends, and diagnostic records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

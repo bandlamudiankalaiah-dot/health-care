@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-canvas: #F6F7F8;
+  --color-surface: #FFFFFF;
+  --color-ink: #072635;
+  --color-ink-muted: #707070;
+  --color-border-subtle: #EDEDED;
+  --color-border-control: #E3E4E6;
+  --color-accent-teal: #01F0D0;
+  --color-accent-mint: #D8FCF7;
+  --color-chart-purple: #8C6FE6;
+  --color-chart-magenta: #E66FD2;
+  --color-chart-plum: #7E6CAB;
+  --color-vital-respiratory: #E0F3FA;
+  --color-vital-temperature: #FFE6E9;
+  --color-vital-heart: #FFE6F1;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #F6F7F8;
+    color: #072635;
+  }
+}
+
+/* Custom sleek scrollbar matching Tech.Care clinical spec */
+.techcare-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.techcare-scrollbar::-webkit-scrollbar-track {
+  background: #E3E4E6;
+  border-radius: 9999px;
+}
+
+.techcare-scrollbar::-webkit-scrollbar-thumb {
+  background: #072635;
+  border-radius: 9999px;
+}
+
+.techcare-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #143d52;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
